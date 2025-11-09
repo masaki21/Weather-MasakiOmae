@@ -46,7 +46,6 @@ class WeatherViewModel: ObservableObject {
 
                     // ロケーション確認用
                     print("LOCATION:", data.location.name)
-
                 // 通信失敗時
                 case .failure(let err):
 
